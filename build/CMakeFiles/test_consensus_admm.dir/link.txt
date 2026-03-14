@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/test_consensus_admm.dir/tests/test_consensus_admm.cpp.o -o test_consensus_admm   -L/home/nikolas/ParallelConstrainedFG/gtsam/build/gtsam  -Wl,-rpath,/home/nikolas/ParallelConstrainedFG/gtsam/build/gtsam libpcfg.a -lgtsam /usr/lib/x86_64-linux-gnu/libtbb.so.12.5 

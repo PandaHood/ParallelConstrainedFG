@@ -1,0 +1,2 @@
+/usr/bin/ar qc libpcfg.a CMakeFiles/pcfg.dir/src/PartitionedProblem.cpp.o CMakeFiles/pcfg.dir/src/OverlappingWindowPartitioner.cpp.o CMakeFiles/pcfg.dir/src/ConsensusADMMSolver.cpp.o CMakeFiles/pcfg.dir/src/CartpoleDynamics.cpp.o
+/usr/bin/ranlib libpcfg.a

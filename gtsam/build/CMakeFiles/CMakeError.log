@@ -1,0 +1,15 @@
+Performing C++ SOURCE FILE Test COMPILER_HAS_WMISSING_OVERRIDE failed with the following output:
+Change Dir: /home/nikolas/gtsam/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_62b61/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_62b61.dir/build.make CMakeFiles/cmTC_62b61.dir/build
+gmake[1]: Entering directory '/home/nikolas/gtsam/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_62b61.dir/src.cxx.o
+/usr/bin/c++ -DCOMPILER_HAS_WMISSING_OVERRIDE  -fPIE   -Wmissing -o CMakeFiles/cmTC_62b61.dir/src.cxx.o -c /home/nikolas/gtsam/build/CMakeFiles/CMakeTmp/src.cxx
+c++: error: unrecognized command-line option '-Wmissing'; did you mean '-Waliasing'?
+gmake[1]: *** [CMakeFiles/cmTC_62b61.dir/build.make:78: CMakeFiles/cmTC_62b61.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/nikolas/gtsam/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_62b61/fast] Error 2
+
+
+Source file was:
+int main() { return 0; }
